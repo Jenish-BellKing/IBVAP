@@ -1,0 +1,33 @@
+zones:
+  - id: Z001
+    name: Northern Boundary
+    camera_id: CAM-001
+    type: restricted
+    polygon:
+      - [100, 100]
+      - [500, 100]
+      - [500, 400]
+      - [100, 400]
+    is_active: true
+
+  - id: Z002
+    name: Eastern Perimeter
+    camera_id: CAM-001
+    type: fence
+    polygon:
+      - [600, 100]
+      - [900, 100]
+      - [900, 500]
+      - [600, 500]
+    is_active: true
+
+  - id: Z003
+    name: Secure Area
+    camera_id: CAM-001
+    type: restricted
+    polygon:
+      - [200, 300]
+      - [400, 300]
+      - [400, 500]
+      - [200, 500]
+    is_active: true
